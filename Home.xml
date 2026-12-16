@@ -1,0 +1,306 @@
+<?xml version='1.0'?>
+<home version='7400' exportFlags='17' name='3D_aaprtementElec.sh3d' camera='topCamera' wallHeight='250.0'>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-2e7d64f6-b905-4a3f-a951-01a47d10bc39' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-00ad774d-4e6c-40f1-bcef-804226733598;pieceOfFurniture-e6758d6f-a28a-4efa-b114-9c44c7f29c03;870.50964;390.7237;250.0;1039.5013;435.74127;250.0;1039.5013;435.74127;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-3f5b64e0-5c6d-46f9-a731-fe26d56e2ce5' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-9baef50b-433a-4d9a-b5b3-075b5f2a03f4;pieceOfFurniture-8ef2e142-e310-4993-9a19-a8ff38063944;1210.9348;529.6288;250.0;1143.4434;554.14685;250.0;1143.4434;554.14685;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-44a142ef-668a-4d62-89b2-5d2354e1607c' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-648cd11c-8afc-4fbf-80dd-683dd2ddc0ca;pieceOfFurniture-7b4d5a82-da1d-4faf-87be-92deb69bad33;1614.0217;398.48615;250.0;1478.3953;561.8468;250.0;1478.3953;561.8468;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-5e787623-98dc-47f4-8817-8db13ad09af9' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-76d027ac-70ca-4b9a-96b7-40d16958f6f3;pieceOfFurniture-214bc3cd-aa6c-4e60-b9bb-8aec35737c6a;1332.86;898.4667;130.0;1332.36;719.94147;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-987cbccc-eed8-44d9-beac-55c5de991f14' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-53bec305-5e7b-4790-aa23-7654846db5d6;pieceOfFurniture-214bc3cd-aa6c-4e60-b9bb-8aec35737c6a;1192.74;765.8128;250.0;1332.36;718.94147;250.0;1332.36;718.94147;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-c13893e5-dde8-4fd2-b170-2cea45c2f0e6' value='7;ff2bb600;2.0;SOLID;;pieceOfFurniture-89dc9d66-25be-4c4c-9ba3-bf19ab13645a;pieceOfFurniture-64a3c3c0-9af7-4a10-b1ef-e084439bf830;1609.127;797.9561;250.0;1353.66;717.7563;250.0;1353.66;717.7563;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-d11edb03-987a-44cd-8f32-9205ce2744d8' value='7;ff2bb600;4.0;SOLID;;pieceOfFurniture-84773c1b-ead1-4f2e-ab00-9fb692f75b72;pieceOfFurniture-7b4d5a82-da1d-4faf-87be-92deb69bad33;1476.1116;561.8468;55.0;1476.1116;561.8468;130.0;1477.3953;561.8468;130.0'/>
+  <property name='it.ld.sh3dplugins.wirings.Wiring@wiring-e0f05087-26a4-473c-8294-a4918fb82f84' value='7;ff2bb600;3.0;SOLID;;pieceOfFurniture-d01d5637-e313-4f3d-ae9b-3a7fa15ede12;pieceOfFurniture-76d027ac-70ca-4b9a-96b7-40d16958f6f3;1332.8601;932.2699;172.5;1332.8601;932.2699;130.0;1332.86;899.4667;130.0'/>
+  <environment groundColor='00A8A8A8' skyColor='00CCE4FC' lightColor='00D0D0D0'/>
+  <observerCamera attribute='observerCamera' lens='PINHOLE' x='664.65594' y='687.7225' z='139.11877' yaw='4.8879547' pitch='-0.4491989' fieldOfView='1.0995575' time='1797076800000'/>
+  <camera attribute='topCamera' lens='PINHOLE' x='3406.7595' y='722.347' z='795.46844' yaw='14.158193' pitch='0.30579758' fieldOfView='1.0995575' time='1797076800000'/>
+  <doorOrWindow catalogId='eTeks#door' name='Door' creator='eTeks' model='1' x='1404.8497' y='528.1785' angle='3.1415927' width='90.0' depth='89.45611' height='210.0' modelMirrored='true' modelSize='14086' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'>
+    <transformation name='sweethome3d_hinge_1' matrix='0.32433745 0 -1.2191808 -0.24295066 0 1 0 0 0.7339397 0 0.32433745 0.32090563'/>
+  </doorOrWindow>
+  <doorOrWindow catalogId='eTeks#door' name='Door' creator='eTeks' model='1' x='1193.6516' y='507.9912' angle='4.712389' width='80.0' depth='79.0868' height='208.5' modelSize='14086' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'>
+    <transformation name='sweethome3d_hinge_1' matrix='0.38923773 0 -1.3356134 -0.21295832 0 1 0 0 0.6352841 0 0.38923773 0.2785085'/>
+  </doorOrWindow>
+  <doorOrWindow catalogId='eTeks#door' name='Door' creator='eTeks' model='1' x='1007.8921' y='505.9912' angle='1.5707964' width='90.0' depth='86.05566' height='210.0' modelMirrored='true' modelSize='14086' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'>
+    <transformation name='sweethome3d_hinge_1' matrix='0.42477965 0 -1.1667957 -0.2031619 0 1 0 0 0.7024042 0 0.42477965 0.30508193'/>
+  </doorOrWindow>
+  <doorOrWindow catalogId='SpaceMushrooms#u29nGjl0QzUxoNyzJxT3' name='Simple door' creator='Space Mushrooms' model='3/simple-door-4.obj' x='1267.1016' y='1002.84607' angle='3.1415927' width='120.0' depth='20.00075' height='210.0' modelSize='5564985' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#doubleFrenchWindow126x200' name='Double French window' creator='eTeks' model='5' x='1591.5012' y='1054.6401' elevation='11.0' angle='3.1415925' width='120.0' depth='27.20075' height='220.0' modelSize='13346' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#doubleWindow126x163' name='Double window' creator='eTeks' model='7' x='1127.5015' y='999.2463' elevation='110.0' angle='3.1415927' width='100.0' depth='27.20075' height='100.0' modelSize='13650' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#doubleWindow126x163' name='Double window' creator='eTeks' model='7' x='1045.9014' y='318.24127' elevation='47.0' angle='1.5707964' width='120.0' depth='27.20075' height='120.0' modelSize='13650' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#doubleWindow126x163' name='Double window' creator='eTeks' model='7' x='1346.46' y='320.24127' elevation='47.0' angle='4.712389' width='120.0' depth='27.20075' height='120.0' modelSize='13650' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#fixedWindow85x123' name='Fixed window' creator='eTeks' model='9' x='1109.0015' y='420.24127' elevation='70.0' angle='3.1415927' width='50.0' depth='20.00075' height='100.0' modelSize='2198' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#fixedWindow85x123' name='Fixed window' creator='eTeks' model='9' x='1111.0015' y='420.24127' elevation='195.0' width='50.0' depth='20.00075' height='50.0' modelSize='2198' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#doorFrame' name='Door frame' creator='eTeks' model='11' x='1089.9182' y='563.65845' width='80.0' depth='25.334082' height='210.0' modelSize='1281' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#fixedWindow85x123' name='Fixed window' creator='eTeks' model='9' x='1271.0015' y='420.24127' elevation='195.0' angle='3.1415927' width='50.0' depth='20.00075' height='50.0' modelSize='2198' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <doorOrWindow catalogId='eTeks#fixedWindow85x123' name='Fixed window' creator='eTeks' model='9' x='1269.0015' y='566.8468' elevation='195.0' angle='3.1415927' width='50.0' depth='20.00075' height='50.0' modelSize='2198' movable='false' cutOutShape='M0,0 v1 h1 v-1 z' wallCutOutOnBothSides='true'/>
+  <pieceOfFurniture catalogId='eTeks#toiletUnit' name='Toilet unit' creator='eTeks' model='13' x='1292.8596' y='470.24127' width='40.0' depth='80.0' height='62.0' modelSize='125874' movable='false'/>
+  <pieceOfFurniture catalogId='SpaceMushrooms#GUdjosvS0ZeBZK6N7AIj' name='Classic white sink' creator='Space Mushrooms' model='15/classic-white-sink-2.obj' x='1210.6514' y='455.54126' elevation='100.0' width='62.3' depth='50.600002' height='29.2' modelSize='434656'/>
+  <pieceOfFurniture name='double-switch-whites' model='17/double-switch-whites.obj' x='1142.4434' y='555.4968' elevation='120.0' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='29265'/>
+  <pieceOfFurniture name='switch-whites' model='19/switch-whites.obj' x='1331.01' y='718.94147' elevation='120.0' angle='1.5707964' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='22006'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1332.1599' y='719.1353' elevation='45.0' angle='1.5707964' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1356.46' y='718.4057' elevation='45.0' angle='4.712389' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='switch-whites' model='19/switch-whites.obj' x='1353.5815' y='717.2206' elevation='120.0' angle='4.712389' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='22006'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1476.1116' y='560.8468' elevation='45.0' angle='3.1415927' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='switch-whites' model='19/switch-whites.obj' x='1477.3953' y='560.4968' elevation='120.0' angle='3.1415927' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='22006'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1353.8599' y='857.8416' elevation='150.0' angle='4.712389' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1354.3662' y='877.42865' elevation='150.0' angle='4.712389' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1352.96' y='837.14136' elevation='150.0' angle='4.712389' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1353.8599' y='981.7412' elevation='45.0' angle='4.712389' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1822.365' y='982.89746' elevation='45.0' angle='1.5707964' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1821.3528' y='636.9914' elevation='45.0' angle='1.5707964' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1455.76' y='227.84674' elevation='45.0' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='964.3601' y='227.29129' elevation='45.0' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='814.4601' y='227.84674' elevation='45.0' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='switch-whites' model='19/switch-whites.obj' x='1038.1514' y='435.74127' elevation='120.0' angle='1.5707964' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='22006'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1309.1655' y='577.64294' elevation='45.0' angle='6.275887' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='plug-TypeE-whites' model='23/plug-TypeE-whites.obj' x='1400.7092' y='1046.5564' elevation='180.0' angle='3.1415925' width='20.0' depth='0.7' height='20.0' color='FFFF4918' modelSize='34328'/>
+  <pieceOfFurniture name='switch-whites' model='19/switch-whites.obj' x='1331.51' y='898.4667' elevation='120.0' angle='1.5707964' width='20.0' depth='2.7' height='20.0' color='FF2BB600' modelSize='22006'/>
+  <pieceOfFurniture name='tableauElectrique' model='25/tableauElectrique.obj' x='1327.56' y='932.2699' elevation='160.0' angle='1.5707964' width='25.0' depth='10.6' height='25.0' color='FFD00084' modelSize='31365'/>
+  <doorOrWindow catalogId='eTeks#serviceHatch' name='Service hatch' creator='eTeks' model='27' x='1342.8599' y='933.6952' elevation='160.0' angle='4.712389' width='30.0' depth='20.00075' height='30.0' modelSize='2316' movable='false' cutOutShape='M0,0 v1 h1 v-1 z'/>
+  <pieceOfFurniture name='WallSocket' model='21/WallSocket.obj' x='1735.2969' y='229.62177' elevation='45.0' width='20.0' depth='2.0' height='20.0' color='FFFF4918' modelSize='50515'/>
+  <pieceOfFurniture name='hangingLight' model='29/hangingLight.obj' x='873.7238' y='388.5809' elevation='200.0' width='32.32422' depth='32.324203' height='37.17952' modelSize='253653'/>
+  <pieceOfFurniture catalogId='Symbol#line' name='line' creator='dorin' model='31' x='1304.5942' y='580.61304' width='10.0' depth='10.0' height='10.0' modelSize='186'/>
+  <pieceOfFurniture catalogId='Symbol#line' name='line' creator='dorin' model='31' x='1142.9226' y='555.6289' width='10.0' depth='10.0' height='10.0' modelSize='186'/>
+  <pieceOfFurniture catalogId='Symbol#line' name='line' creator='dorin' model='31' x='1136.26' y='556.15393' width='10.0' depth='10.0' height='10.0' modelSize='186'/>
+  <pieceOfFurniture catalogId='Symbol#line' name='line' creator='dorin' model='31' x='1314.9944' y='580.4756' width='10.0' depth='10.0' height='10.0' modelSize='186'/>
+  <pieceOfFurniture name='hangingLight' model='29/hangingLight.obj' x='1617.6377' y='399.2897' elevation='200.0' width='32.32422' depth='32.324203' height='37.17952' modelSize='253653'/>
+  <pieceOfFurniture name='hanging-restaurant-light' model='34/hanging-restaurant-light.obj' x='1572.9673' y='797.1525' elevation='200.0' width='40.0' depth='40.0' height='40.0' modelSize='677742'/>
+  <pieceOfFurniture name='hanging-restaurant-light' model='34/hanging-restaurant-light.obj' x='1193.4543' y='767.24133' elevation='200.0' width='40.0' depth='40.0' height='40.0' modelSize='677742'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1331.4747' y='936.92883' angle='1.5813369' width='2.0' depth='2.0' height='160.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='814.64307' y='228.36548' angle='1.5813369' width='2.0' depth='2.0' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='959.7368' y='227.71552' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='968.4868' y='228.1405' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1821.0369' y='638.56573' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1821.9119' y='980.0906' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1451.137' y='227.49051' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1737.3118' y='230.1655' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1461.2617' y='227.71548' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1479.9119' y='560.69055' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1469.0869' y='560.44055' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1822.8118' y='988.6404' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.4369' y='973.3154' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.412' y='856.74054' angle='6.241017' width='1.0' depth='1.0' height='155.0' color='FF000BE7' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.1118' y='988.61523' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.387' y='836.0154' angle='1.5813369' width='2.0' depth='2.0' height='150.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.4551' y='943.9019' angle='1.5813369' width='2.0' depth='2.0' height='160.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.3619' y='936.79065' angle='1.5813369' width='1.0' depth='1.0' height='160.0' color='FF2D1300' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.2665' y='903.23895' elevation='165.0' angle='1.5813369' width='35.0' depth='2.0' height='1.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.9369' y='713.1407' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.3373' y='782.1905' elevation='160.0' angle='1.5813369' width='90.0' depth='2.0' height='1.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.012' y='738.09064' elevation='135.0' angle='1.5813369' width='2.0' depth='2.0' height='25.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.5869' y='721.9157' angle='1.5813369' width='2.0' widthInPlan='1.9999995' depth='2.0' depthInPlan='1.9999995' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1353.5371' y='732.66547' elevation='135.0' angle='1.5813369' width='10.0' depth='2.0' height='1.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1314.5326' y='577.5342' angle='1.5813369' width='2.0' depth='2.0' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1332.3208' y='924.3168' angle='1.5813369' width='2.0' depth='2.0' height='165.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1332.984' y='712.654' angle='1.5813369' width='2.0' depth='2.0' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1304.337' y='577.79224' angle='1.5813369' width='2.0' depth='2.0' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1331.8185' y='723.3619' angle='1.5813369' width='2.0' depth='2.0' height='42.0' color='FFFF4918' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1136.2446' y='557.39075' angle='1.5813369' width='2.0' depth='2.0' height='120.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1355.1768' y='717.6689' elevation='70.0' angle='1.5813369' width='2.0' depth='2.0' height='55.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1038.5433' y='439.47437' angle='1.5813369' width='2.0' depth='2.0' height='120.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1401.5667' y='1046.3403' angle='1.5813369' width='1.0' depth='2.0' height='180.0' color='FF2D1300' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1145.1896' y='557.80743' angle='1.5813369' width='2.0' depth='2.0' height='120.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1548.5631' y='480.29453' elevation='240.0' angle='2.2757168' width='210.63153' widthInPlan='210.63152' depth='2.1693585' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1478.483' y='561.51373' elevation='60.0' angle='1.5161047' width='2.0' depth='2.0' height='180.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='955.9023' y='411.9488' elevation='240.0' angle='3.4257476' width='172.511' depth='1.583122' depthInPlan='1.5831221' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1464.9939' y='759.03656' elevation='240.0' angle='3.486732' width='230.0' depth='2.1693585' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1261.4296' y='743.0554' elevation='240.0' angle='2.8027053' width='146.38016' widthInPlan='146.38017' depth='1.8139508' depthInPlan='1.8139511' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.596' y='719.1276' elevation='135.0' angle='3.486732' width='2.0' depth='2.1693585' height='105.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1332.0532' y='807.5775' elevation='130.0' angle='1.5720147' width='165.0' depth='1.4626192' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1355.1768' y='717.6689' elevation='70.0' angle='1.5813369' width='2.0' depth='2.0' height='55.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1330.49' y='718.59247' elevation='140.0' angle='3.486732' width='2.0' depth='2.1693585' height='105.17859' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1354.0608' y='931.26495' angle='4.7393103' width='4.0' depth='2.1693585' height='160.0' color='FF5E1400' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1038.4456' y='435.744' elevation='135.0' angle='4.757593' width='3.418035' widthInPlan='3.4180343' depth='2.4185848' depthInPlan='2.4185853' height='105.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1198.2635' y='533.06396' elevation='250.0' angle='2.759039' width='110.77327' depth='1.610953' depthInPlan='1.6109526' height='2.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <pieceOfFurniture catalogId='eTeks#texturableBox' name='Box' creator='eTeks' model='36/texturableBox.obj' x='1146.1217' y='553.4198' elevation='135.0' angle='3.0995057' width='2.0' depth='2.0' height='115.0' color='FF2BB600' shininess='0.0' modelSize='1661'/>
+  <wall id='wall-86556633-4917-4ce2-8cc7-0ec75a7a0459' wallAtStart='wall-234bfa5a-ebd9-4bf2-b0b5-8ebdc5cd4421' xStart='750.86' yStart='216.84674' xEnd='1832.8586' yEnd='216.84674' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-234bfa5a-ebd9-4bf2-b0b5-8ebdc5cd4421' wallAtStart='wall-86556633-4917-4ce2-8cc7-0ec75a7a0459' wallAtEnd='wall-ac66f8b8-f530-4f22-a78c-1bf3aff367bb' xStart='750.86' yStart='216.84674' xEnd='750.86' yEnd='566.8468' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-ac66f8b8-f530-4f22-a78c-1bf3aff367bb' wallAtStart='wall-234bfa5a-ebd9-4bf2-b0b5-8ebdc5cd4421' wallAtEnd='wall-ff0e33de-b024-4e91-abe6-b9344479aafb' xStart='750.86' yStart='566.8468' xEnd='1040.3538' yEnd='566.8468' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-ff0e33de-b024-4e91-abe6-b9344479aafb' wallAtStart='wall-ac66f8b8-f530-4f22-a78c-1bf3aff367bb' wallAtEnd='wall-50e781bd-24be-4d38-b382-92dca22d6e43' xStart='1040.3538' yStart='566.8468' xEnd='1040.3538' yEnd='1002.84607' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-50e781bd-24be-4d38-b382-92dca22d6e43' wallAtStart='wall-ff0e33de-b024-4e91-abe6-b9344479aafb' wallAtEnd='wall-7f065dc9-dbc9-446f-8180-a0dc09fc94f6' xStart='1040.3538' yStart='1002.84607' xEnd='1342.8599' yEnd='1002.84607' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-7f065dc9-dbc9-446f-8180-a0dc09fc94f6' wallAtStart='wall-50e781bd-24be-4d38-b382-92dca22d6e43' wallAtEnd='wall-b9c76d5b-2af1-4888-b73e-dc8137d53b24' xStart='1342.8599' yStart='1002.84607' xEnd='1342.8599' yEnd='1156.8457' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-b9c76d5b-2af1-4888-b73e-dc8137d53b24' wallAtStart='wall-7f065dc9-dbc9-446f-8180-a0dc09fc94f6' wallAtEnd='wall-3a37105b-65fe-4d2e-bc1e-a5e5bb9d8399' xStart='1342.8599' yStart='1156.8457' xEnd='1832.8586' yEnd='1156.8457' height='120.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-3a37105b-65fe-4d2e-bc1e-a5e5bb9d8399' wallAtStart='wall-b9c76d5b-2af1-4888-b73e-dc8137d53b24' xStart='1832.8586' yStart='1156.8457' xEnd='1832.8586' yEnd='207.84674' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-fbf5e90d-2368-4c05-b006-f5caa16dcc7f' xStart='1344.1934' yStart='1056.907' xEnd='1834.1921' yEnd='1056.9067' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-a7eb10f0-92a7-4bff-9568-36156c391677' wallAtStart='wall-b550bc06-1ce2-4e24-bbf1-c6eb962fb457' xStart='1049.5015' yStart='420.24127' xEnd='1049.5015' yEnd='212.24127' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-b550bc06-1ce2-4e24-bbf1-c6eb962fb457' wallAtStart='wall-a7eb10f0-92a7-4bff-9568-36156c391677' wallAtEnd='wall-7c2f950e-35cc-47cf-8b13-ef7555885947' xStart='1049.5015' yStart='420.24127' xEnd='1342.8599' yEnd='420.24127' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-7c2f950e-35cc-47cf-8b13-ef7555885947' wallAtStart='wall-b550bc06-1ce2-4e24-bbf1-c6eb962fb457' xStart='1342.8599' yStart='420.24127' xEnd='1342.8599' yEnd='216.84674' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-f8e42cf5-5f55-401c-9650-c03ca53046f2' wallAtStart='wall-235cf811-a8c6-4623-a42d-983d3103c0a3' wallAtEnd='wall-42631f1d-27dd-4068-a16e-a2c9c5a0f1c7' xStart='1160.1682' yStart='568.1802' xEnd='1342.8599' yEnd='566.8468' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-42631f1d-27dd-4068-a16e-a2c9c5a0f1c7' wallAtStart='wall-f8e42cf5-5f55-401c-9650-c03ca53046f2' xStart='1342.8599' yStart='566.8468' xEnd='1342.8599' yEnd='420.24127' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-7bedf1b6-967d-4427-acea-b03f9d028df4' xStart='1342.8599' yStart='1002.84607' xEnd='1342.8599' yEnd='693.84686' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-7420f0c6-9d19-49ad-a794-087fb76a3ac8' xStart='1342.8599' yStart='566.8468' xEnd='1832.8586' yEnd='566.8468' height='250.0' thickness='10.0' pattern='hatchUp'/>
+  <wall id='wall-235cf811-a8c6-4623-a42d-983d3103c0a3' wallAtStart='wall-f8e42cf5-5f55-401c-9650-c03ca53046f2' xStart='1160.1682' yStart='568.1802' xEnd='1160.1682' yEnd='421.57465' height='250.0' thickness='10.0' pattern='hatchUp'/>
+  <wall id='wall-a1c5ea27-2218-495e-96b2-bcbdd74c486e' wallAtStart='wall-0f2c36ea-ef0a-4101-9cf6-08f692c468aa' xStart='1044.8599' yStart='566.8468' xEnd='1044.8599' yEnd='420.24127' height='250.0' thickness='10.0' pattern='hatchUp'/>
+  <wall id='wall-0f2c36ea-ef0a-4101-9cf6-08f692c468aa' wallAtStart='wall-a1c5ea27-2218-495e-96b2-bcbdd74c486e' xStart='1044.8599' yStart='566.8468' xEnd='1173.8599' yEnd='566.8468' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <wall id='wall-3218f783-1f4f-476e-a03b-02da1495c19d' xStart='1196.5391' yStart='993.22784' xEnd='1196.5391' yEnd='890.22797' height='150.0' thickness='20.0' arcExtent='0.039305337' pattern='hatchUp'/>
+  <wall id='wall-844ce280-cff0-4b94-a6ec-72d88a0e073a' xStart='1344.1934' yStart='576.01904' xEnd='1344.1934' yEnd='617.0192' height='250.0' thickness='20.0' pattern='hatchUp'/>
+  <polyline id='polyline-50f5313f-16ed-4fd8-bd26-ef3eacbd4c8a' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1353.3276' y='943.1495'/>
+    <point x='1399.9778' y='942.6995'/>
+    <point x='1400.887' y='972.24243'/>
+    <point x='1352.7622' y='972.24243'/>
+  </polyline>
+  <polyline id='polyline-5d7ff915-8320-4991-b35f-96c5ba09c173' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1353.4292' y='988.4634'/>
+    <point x='1821.7781' y='988.4634'/>
+  </polyline>
+  <polyline id='polyline-1fae48af-af6a-4094-9505-f76d7c49a6d4' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1821.5559' y='980.4636'/>
+    <point x='1749.0566' y='980.4636'/>
+    <point x='1749.0566' y='638.4637'/>
+    <point x='1822.5559' y='638.4637'/>
+  </polyline>
+  <polyline id='polyline-13f8bbe0-9f38-490b-88d5-134fe02f5e3a' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1351.2402' y='836.5078'/>
+    <point x='1398.4404' y='836.958'/>
+    <point x='1400.6904' y='722.3831'/>
+    <point x='1351.6904' y='722.3831'/>
+  </polyline>
+  <polyline id='polyline-49fbec74-2a87-4f45-8cc8-a4e344db5761' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1479.2058' y='559.9038'/>
+    <point x='1479.2058' y='289.90375'/>
+    <point x='1451.2058' y='289.90375'/>
+    <point x='1451.2058' y='228.60376'/>
+  </polyline>
+  <polyline id='polyline-052349ca-a7a9-4d3d-8926-929e6ac89fa4' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1461.0571' y='228.76349'/>
+    <point x='1461.0571' y='275.4635'/>
+    <point x='1737.0566' y='275.4635'/>
+    <point x='1737.0566' y='228.4635'/>
+  </polyline>
+  <polyline id='polyline-6463e138-037f-486b-a135-3422110bdccb' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1353.6333' y='713.3344'/>
+    <point x='1402.1333' y='713.3344'/>
+    <point x='1403.1682' y='534.4635'/>
+    <point x='1469.1682' y='534.4635'/>
+    <point x='1469.1682' y='560.9636'/>
+  </polyline>
+  <polyline id='polyline-33a00334-7695-499b-954a-8331d76c62d5' thickness='3.0' elevation='0.0' color='FFFF5105'>
+    <point x='814.60986' y='228.08572'/>
+    <point x='814.60986' y='288.7857'/>
+    <point x='959.60986' y='288.7857'/>
+    <point x='959.60986' y='228.6857'/>
+  </polyline>
+  <polyline id='polyline-c1e0b14a-e6ba-4e36-9b76-b601f5265ef7' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='968.6127' y='228.67459'/>
+    <point x='968.6127' y='481.5746'/>
+    <point x='1080.6125' y='481.5746'/>
+  </polyline>
+  <polyline id='polyline-4950524d-9bce-4589-991d-c297ca6a9a98' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1080.9502' y='481.35645'/>
+    <point x='1080.9502' y='606.3566'/>
+    <point x='1304.8499' y='606.3566'/>
+    <point x='1304.8499' y='579.45654'/>
+  </polyline>
+  <polyline id='polyline-ea4d1523-7a5b-4459-b7fa-209d31303f5f' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1313.9515' y='578.8302'/>
+    <point x='1313.9515' y='671.1303'/>
+    <point x='1281.9512' y='671.1303'/>
+    <point x='1281.9512' y='712.03033'/>
+    <point x='1332.9515' y='712.03033'/>
+  </polyline>
+  <polyline id='polyline-97f865d6-d195-4f6e-895c-2a8bbb7a292f' thickness='2.0' elevation='0.0' color='FFFF5105'>
+    <point x='1331.8335' y='723.21356'/>
+    <point x='1279.8333' y='723.21356'/>
+    <point x='1280.6333' y='937.31384'/>
+    <point x='1331.6335' y='937.31384'/>
+  </polyline>
+  <polyline id='polyline-797e8bd3-2dd3-4104-bda8-fb0cd3272023' thickness='2.0' elevation='0.0' color='FF2BB600'>
+    <point x='1137.7236' y='543.2302'/>
+    <point x='1098.7236' y='543.13025'/>
+    <point x='1098.7236' y='839.1301'/>
+    <point x='1276.7236' y='839.1301'/>
+    <point x='1276.7236' y='924.13074'/>
+    <point x='1331.7236' y='924.13074'/>
+  </polyline>
+  <polyline id='polyline-dd97d56a-09f1-4d89-84c1-1c3494543af7' thickness='2.0' elevation='0.0' color='FF000000'>
+    <point x='1400.8125' y='1046.7004'/>
+    <point x='1401.0376' y='997.45166'/>
+    <point x='1416.1875' y='997.45166'/>
+    <point x='1416.1875' y='986.4519'/>
+    <point x='1407.6875' y='986.4519'/>
+    <point x='1407.6875' y='936.9525'/>
+    <point x='1333.1875' y='936.9525'/>
+  </polyline>
+  <polyline id='polyline-43db89d8-0127-423c-ba9b-7edd9d39398e' thickness='2.0' elevation='0.0' color='FF000BE7'>
+    <point x='1388.3279' y='1097.564'/>
+    <point x='1478.8281' y='1097.564'/>
+    <point x='1478.8281' y='997.56445'/>
+    <point x='1492.8279' y='997.56445'/>
+    <point x='1492.8279' y='986.56494'/>
+    <point x='1476.8281' y='986.56494'/>
+    <point x='1476.8281' y='857.06525'/>
+    <point x='1353.3279' y='857.06525'/>
+  </polyline>
+  <polyline id='polyline-426a927c-9878-4443-bb64-d1868a57c3fe' thickness='5.0' elevation='0.0' color='FF5E1400'>
+    <point x='1333.4031' y='931.42786'/>
+    <point x='1471.4031' y='931.42786'/>
+    <point x='1471.4031' y='924.42786'/>
+    <point x='1488.4031' y='924.42786'/>
+    <point x='1488.4031' y='933.42786'/>
+    <point x='1588.4026' y='933.42786'/>
+    <point x='1588.4026' y='1136.4265'/>
+    <point x='1701.4023' y='1136.4265'/>
+    <point x='1701.4023' y='1153.4263'/>
+  </polyline>
+  <polyline id='polyline-3ffeb485-e682-472f-9bde-7709031cfab0' thickness='2.0' elevation='0.0' color='FF2BB600'>
+    <point x='1136.81' y='542.5288'/>
+    <point x='1136.81' y='555.52893'/>
+  </polyline>
+  <polyline id='polyline-e4349e7d-5439-4d31-914e-7abb9ddac09e' thickness='2.0' elevation='0.0' color='FF2BB600'>
+    <point x='1039.1567' y='439.7444'/>
+    <point x='992.15686' y='439.7444'/>
+    <point x='992.15686' y='472.74432'/>
+    <point x='1144.1567' y='472.74432'/>
+    <point x='1144.1567' y='556.7445'/>
+  </polyline>
+  <dimensionLine id='dimensionLine-c85d824d-04f7-45b5-b20d-daa09397db84' xStart='1353.0327' yStart='709.3588' elevationStart='140.0' xEnd='1353.0327' yEnd='694.3588' elevationEnd='140.0' offset='3.1604614' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='16.5'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-62497513-cc23-4778-a095-40d28250223b' xStart='1356.3599' yStart='709.2414' elevationStart='55.0' xEnd='1356.3599' yEnd='694.2414' elevationEnd='55.0' offset='2.9000244' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-463e67d6-a15d-44e7-819d-31edda5957a8' xStart='1039.46' yStart='460.84137' elevationStart='135.0' xEnd='1039.46' yEnd='445.8413' elevationEnd='135.0' offset='-6.700012' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-90428bcd-91d2-4284-bc7b-b93c1219ca67' xStart='1319.26' yStart='578.14124' elevationStart='55.0' xEnd='1334.26' yEnd='578.14124' elevationEnd='55.0' offset='4.200012' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-8007a373-1668-4e5b-bd86-c6d3a8f2dafe' xStart='1332.26' yStart='708.8415' elevationStart='55.0' xEnd='1332.26' yEnd='693.8415' elevationEnd='55.0' offset='-3.7000122' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-3c9a5b49-cf3f-427c-9ce7-0fad4f28f329' xStart='1331.3599' yStart='708.94147' elevationStart='135.0' xEnd='1331.3599' yEnd='693.94147' elevationEnd='135.0' offset='-3.7000122' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-18e56b7c-58e5-406f-89d4-43e8d5c6ee0d' xStart='1450.01' yStart='553.6664' elevationStart='55.0' xEnd='1465.01' yEnd='553.6664' elevationEnd='55.0' offset='-6.075012' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <dimensionLine id='dimensionLine-d24a5206-a46e-43b9-b9a6-8c3d5b211756' xStart='1451.4475' yStart='545.99133' elevationStart='135.0' xEnd='1466.4478' yEnd='545.99133' elevationEnd='135.0' offset='-6.075012' pitch='-1.5707964' visibleIn3D='true'>
+    <textStyle attribute='lengthStyle' fontSize='18.0'/>
+  </dimensionLine>
+  <label id='label-d0f278b7-5012-4e68-9083-c9364055178f' x='901.3044' y='192.71794' angle='6.273987' elevation='260.0' pitch='1.5707964' color='FFFF4918'>
+    <textStyle fontName='Berlin Sans FB Demi' fontSize='40.0'/>
+    <text>CH_2</text>
+  </label>
+  <label id='label-013fb552-4885-4276-8948-9421010ac005' x='1857.764' y='825.00525' angle='1.5713774' elevation='260.0' pitch='1.5707964' color='FFFF4918'>
+    <textStyle fontName='Berlin Sans FB Demi' fontSize='40.0'/>
+    <text>Salon</text>
+  </label>
+  <label id='label-54317495-1389-4b4d-9141-3a77cbb15bbc' x='1027.1251' y='777.1389' angle='4.7297235' elevation='260.0' pitch='1.5707964' color='FFFF4918'>
+    <textStyle fontName='Berlin Sans FB Demi' fontSize='40.0'/>
+    <text>Cuisine</text>
+  </label>
+  <label id='label-45adfeb0-f296-4912-9849-83b6247e081a' x='1251.3356' y='510.7823' angle='1.5114185' elevation='240.0' pitch='0.0' color='FF2BB600'>
+    <textStyle fontSize='21.0'/>
+    <text>3 METRE</text>
+  </label>
+  <label id='label-13b50e64-6094-4931-8537-f80cfb3f447d' x='1547.9507' y='953.79156' pitch='0.0' color='FF5E1400'>
+    <textStyle fontSize='18.5'/>
+    <text>Steg</text>
+  </label>
+  <label id='label-091f7582-adda-46a9-a6c9-b496d55d4ae5' x='1431.7004' y='873.39136' pitch='0.0' color='FF000BE7'>
+    <textStyle fontSize='18.0'/>
+    <text>TV</text>
+  </label>
+  <label id='label-468f8962-a108-48e0-9c23-06216dd07a96' x='1596.5862' y='189.21416' angle='6.273987' elevation='260.0' pitch='1.5707964' color='FFFF4918'>
+    <textStyle fontName='Berlin Sans FB Demi' fontSize='40.0'/>
+    <text>CH_1</text>
+  </label>
+</home>
