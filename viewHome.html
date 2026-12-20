@@ -74,28 +74,35 @@ body {
 }
 
 #viewerCredit {
-  display: none;
+  display: none !important;
 }
 
-/* Custom TechDesign footer */
+/* TECHDESIGN FOOTER */
 #customFooter {
-  position: fixed;
-  bottom: 12px;
-  right: 15px;
-  z-index: 1000;
-  color: white;
-  font: 13px Arial, sans-serif;
-  text-shadow: 0 1px 4px #000;
+  position: fixed !important;
+  bottom: 15px !important;
+  right: 20px !important;
+  z-index: 2147483647 !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 6px;
+  color: #ffffff !important;
+  font: 13px Arial, sans-serif !important;
+  text-shadow: none !important;
+  pointer-events: auto !important;
 }
 
 #customFooter a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
 }
 
 #customFooter a:hover {
-  text-decoration: underline;
+  text-decoration: underline !important;
 }
 </style>
 </head>
@@ -117,14 +124,6 @@ body {
   <label for="virtualVisit">Virtual visit</label>
 
   <select id="levelsAndCameras"></select>
-</div>
-
-<!-- Custom footer credit -->
-<div id="customFooter">
-  Created by
-  <a href="https://techdesign.dev" target="_blank" rel="noopener noreferrer">
-    Ramzi.d | TechDesign
-  </a>
 </div>
 
 <script>
@@ -190,6 +189,16 @@ body {
     }
   );
 </script>
+
+<!-- FOOTER: CREATED BY RAMZI.D -->
+<div id="customFooter">
+  Created by
+  <a href="https://techdesign.dev"
+     target="_blank"
+     rel="noopener noreferrer">
+    Ramzi.d | TechDesign
+  </a>
+</div>
 
 </body>
 </html>
