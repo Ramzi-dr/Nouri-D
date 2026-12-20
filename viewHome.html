@@ -1,4 +1,4 @@
- 
+
 <!--
    viewHome.html - Sweet Home 3D HTML5 Viewer 1.9.1
 -->
@@ -76,6 +76,27 @@ body {
 #viewerCredit {
   display: none;
 }
+
+/* Custom TechDesign footer */
+#customFooter {
+  position: fixed;
+  bottom: 12px;
+  right: 15px;
+  z-index: 1000;
+  color: white;
+  font: 13px Arial, sans-serif;
+  text-shadow: 0 1px 4px #000;
+}
+
+#customFooter a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#customFooter a:hover {
+  text-decoration: underline;
+}
 </style>
 </head>
 
@@ -96,6 +117,14 @@ body {
   <label for="virtualVisit">Virtual visit</label>
 
   <select id="levelsAndCameras"></select>
+</div>
+
+<!-- Custom footer credit -->
+<div id="customFooter">
+  Created by
+  <a href="https://techdesign.dev" target="_blank" rel="noopener noreferrer">
+    Ramzi.d | TechDesign
+  </a>
 </div>
 
 <script>
